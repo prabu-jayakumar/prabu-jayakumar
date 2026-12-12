@@ -28,6 +28,14 @@ I build the test automation, performance engineering, and agentic AI tooling tha
 
 ---
 
+### Featured Project
+
+**Document Assistant (RAG Knowledge Base)** *(Private repository — available for live walkthrough on request)*
+- Retrieval-Augmented Generation (RAG) web app for querying PDF documents with persistent vector storage (`./chroma_db`) and source-chunk citations.
+- **Stack:** Streamlit · LangChain · ChromaDB · HuggingFace Embeddings (`all-MiniLM-L6-v2`) · Google Gemini (`gemini-2.5-flash`)
+
+---
+
 ### Tech Stack
 - **Automation & Agentic AI:** Playwright, Selenium, Claude Code, Cursor, GitHub Copilot, MCP, RAG, REST API Testing
 - **Languages:** C#, Python, PowerShell
